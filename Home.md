@@ -5,6 +5,7 @@ Welcome to the GiraffeMoor wiki!
 
 
 - [What is GiraffeMoor?](#what-is-giraffeMoor)
+- [GiraffeMoor's history](#giraffeMoors-history)
 - [Authors](#authors)
 - [Disclaimers](#disclaimers)
 
@@ -15,6 +16,13 @@ Welcome to the GiraffeMoor wiki!
 started by [Prof. Alfredo Gay Neto](http://sites.poli.usp.br/p/alfredo.gay/#me-section) at the [University of São Paulo](https://www5.usp.br/#english), Brazil. 
 The main goal of **GiraffeMoor** is to help the user to generate FEM models of mooring systems with little information and invoke the Giraffe solver. 
 **GiraffeMoor** also summarizes the mooring system static configuration, with information like geometrical configuration (whether the lines are catenaries, lazy waves, etc), touchdown point, top tension, stiffness matrix, etc. 
+
+GiraffeMoor does not have the mission of being a completely generic and detailed subsea structures modeler, which would be too ambitious. Structural problems, however, which may include different mooring lines, power cables, and also the floating unit can be sketched in such a way that permits easily including other features and integration with other tools – not only GIRAFFE.
+
+# GiraffeMoor's history
+
+GiraffeMoor implementation was started in 2019 by Prof. Alfredo Gay Neto, at the University of São Paulo, Brazil. The master student Giovanni Aiosa do Amaral contributed with a (inextensible) catenary formulation implementation – which was developed by himself and later expanded to extensible multi-segment catenaries. 
+Later Guilherme Rocha Martins joined the group and became the main responsible for the GiraffeMoor. During his development, some features were included like different ways to impose displacement, change constraints, and features to model structures like risers and umbilicals, like multi-segment extensible catenaries.
 
 
 # Authors
