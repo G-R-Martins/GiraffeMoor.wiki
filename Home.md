@@ -6,7 +6,7 @@ Welcome to the GiraffeMoor wiki!
 
 - [What is GiraffeMoor?](#what-is-giraffeMoor)
 - [Authors](#authors)
-
+- [Disclaimers](#disclaimers)
 
 
 # What is GiraffeMoor?
@@ -19,9 +19,8 @@ The main goal of **GiraffeMoor** is to help the user to generate FEM models of m
 
 # Authors
 
-### Produced by Alfredo Gay Neto and Guilherme Rocha Martins at University of São Paulo, Brazil.
 
-## **Alfredo Gay Neto**
+## Alfredo Gay Neto
 <img src="http://sites.poli.usp.br/p/alfredo.gay/images/alfredo.jpg" width=200>
 
 Associate Professor at University of São Paulo. Mechanical Engineer at Polytechnic School at the University of São paulo, Doctor of Sciences at the same institution and post-doc with a part-time at Leibniz Universität-Hannover, Germany. Researches computational mechanics models,  with a focus on contact problems.
@@ -46,15 +45,11 @@ MSc student at Polytechnic School of University of São Paulo and Bachelor at th
 - LinkedIn: https://www.linkedin.com/in/guilherme-r-martins/
 - Research Gate: https://www.researchgate.net/profile/Guilherme-Martins-57
 
-<br>
-
-***
 
 <br>
 
-# **Disclaimers**
+# Disclaimers
 
-<br>
 
 ## Code usage and warranty
 
