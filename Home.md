@@ -5,6 +5,7 @@ Welcome to the GiraffeMoor wiki!
 
 
 - [What is GiraffeMoor?](#what-is-giraffeMoor)
+- [Authors](#authors)
 
 
 
@@ -15,3 +16,61 @@ started by [Prof. Alfredo Gay Neto](http://sites.poli.usp.br/p/alfredo.gay/#me-s
 The main goal of **GiraffeMoor** is to help the user to generate FEM models of mooring systems with little information and invoke the Giraffe solver. 
 **GiraffeMoor** also summarizes the mooring system static configuration, with information like geometrical configuration (whether the lines are catenaries, lazy waves, etc), touchdown point, top tension, stiffness matrix, etc. 
 
+
+# Authors
+
+### Produced by Alfredo Gay Neto and Guilherme Rocha Martins at University of São Paulo, Brazil.
+
+## **Alfredo Gay Neto**
+<img src="http://sites.poli.usp.br/p/alfredo.gay/images/alfredo.jpg" width=200>
+
+Associate Professor at University of São Paulo. Mechanical Engineer at Polytechnic School at the University of São paulo, Doctor of Sciences at the same institution and post-doc with a part-time at Leibniz Universität-Hannover, Germany. Researches computational mechanics models,  with a focus on contact problems.
+
+
+**Contact:**
+
+- e-mail: alfredo.gay@usp.br
+- Research Gate: http://www.researchgate.net/profile/Alfredo_Neto2
+
+***
+
+## Guilherme Rocha Martins
+<img src="https://avatars.githubusercontent.com/u/68667588?v=4" width=200>
+
+MSc student at Polytechnic School of University of São Paulo and Bachelor at the same school. Besides the research about modeling and analysis of mooring system of floating offshore wind turbine (FOWT), I've worked as an analyst in Accenture, a global consulting company, and since Jan/23 I have been a trainee at Nitro, a Brazilian chemical industry.
+
+
+**Contact:**
+
+- e-mail: guilherme.rocha.martins@usp.br
+- LinkedIn: https://www.linkedin.com/in/guilherme-r-martins/
+- Research Gate: https://www.researchgate.net/profile/Guilherme-Martins-57
+
+<br>
+
+***
+
+<br>
+
+# **Disclaimers**
+
+<br>
+
+## Code usage and warranty
+
+The purpose of this content is purely educational and there is no warranty of any kind.
+The goal is to help researchers who want to use a free FEM-based solver (Giraffe) to simulate subsea systems.
+
+The usage responsibility is of each user and programmer entirely. The authors are not in charge of any responsibility or consequence(s) about the usage of this repository content.
+
+Make sure to be compliant with the GiraffeMoor [LICENSE](https://github.com/G-R-Martins/GiraffeMoor/blob/master/LICENSE).
+
+## IDE and OS supported
+
+GiraffeMoor is built and tested only with MSVC (Microsoft Visual Studio) and Windows platform. It is possible - and planned - to expand to Linux and Mac and support other compilers, but this is far from being the current priority.
+Pull requests to encompass other platforms and compilers are welcome, the CMake file might facilitate this.
+
+## Coding style
+
+The first scratch of the code was heavily influenced by the C language.
+Due to a "more in-depth" contact later with C++ (and a personal preference), the code has been slowly converted to a "modern C++ style", but you might see some style mixing - e.g., raw and smart pointers. 
